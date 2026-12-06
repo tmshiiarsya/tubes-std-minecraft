@@ -1,0 +1,6 @@
+#ifndef FURNACE_H_INCLUDED
+#define FURNACE_H_INCLUDED
+
+
+
+#endif // FURNACE_H_INCLUDED
