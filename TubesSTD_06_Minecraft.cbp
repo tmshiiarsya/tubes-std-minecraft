@@ -32,6 +32,10 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="chest.h" />
+ 		<Unit filename="chest.cpp" />
+ 		<Unit filename="furnace.h" />
+ 		<Unit filename="furnace.cpp" />
 		<Unit filename="main.cpp" />
 		<Extensions />
 	</Project>
