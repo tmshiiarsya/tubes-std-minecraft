@@ -1,5 +1,6 @@
 # Tugas Besar Mata Kuliah Struktur Data
-# Simulasi Sistem Penyimpanan Peti dan Peleburan - Minecraft
+
+**Simulasi Sistem Penyimpanan Peti dan Peleburan - Minecraft**
 
 Aplikasi *console* berbasis C++ ini mereplikasi mekanik **Chest Storage** dan **Furnace Smelting** dari game Minecraft menggunakan kombinasi struktur data nonlinier (**Multi Linked List**) dan linier (**Queue FIFO**) tanpa *library* struktur data siap pakai (STL container).
 
