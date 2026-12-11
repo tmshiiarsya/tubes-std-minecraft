@@ -1,6 +1,5 @@
-# Simulasi Sistem Penyimpanan Peti dan Peleburan — Minecraft
-
-Tugas Besar Mata Kuliah **Struktur Data**
+# Tugas Besar Mata Kuliah Struktur Data
+# Simulasi Sistem Penyimpanan Peti dan Peleburan - Minecraft
 
 Aplikasi *console* berbasis C++ ini mereplikasi mekanik **Chest Storage** dan **Furnace Smelting** dari game Minecraft menggunakan kombinasi struktur data nonlinier (**Multi Linked List**) dan linier (**Queue FIFO**) tanpa *library* struktur data siap pakai (STL container).
 
@@ -9,9 +8,9 @@ Aplikasi *console* berbasis C++ ini mereplikasi mekanik **Chest Storage** dan **
 
 | No | Nama | NIM | Peran & Tanggung Jawab |
 | :--- | :--- | :--- | :--- |
-| 1 | Tamashii Arsya Puteri Ramadhani | 103052500051 | Ketua — ADT Multi Linked List (`chest.h`, `chest.cpp`) & `autoStackItem` |
-| 2 | Kesya Verlita Melati | 103052500060 | Anggota 2 — ADT Queue (`furnace.h`, `furnace.cpp`) & `calculateFuelAndTime` |
-| 3 | Jafar Shiddiq | 103052500002 | Anggota 3 — Integrasi ADT & Menu (`main.cpp`), `README.md`, & Laporan Final |
+| 1 | Tamashii Arsya Puteri Ramadhani | 103052500051 | Ketua - ADT Multi Linked List (`chest.h`, `chest.cpp`) & `autoStackItem` |
+| 2 | Kesya Verlita Melati | 103052500060 | Anggota 1 - ADT Queue (`furnace.h`, `furnace.cpp`) & `calculateFuelAndTime` |
+| 3 | Jafar Shiddiq | 103052500002 | Anggota 2 - Integrasi ADT & Menu (`main.cpp`), `README.md`, & Laporan Final |
 
 ---
 
