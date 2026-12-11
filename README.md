@@ -16,12 +16,12 @@ Aplikasi *console* berbasis C++ ini mereplikasi mekanik **Chest Storage** dan **
 ---
 
 ## Struktur Data yang Digunakan
-1. **Multi Linked List (1-to-N, Singly Linked List) — `chest.h` & `chest.cpp`**
+1. **Multi Linked List (1-to-N, Singly Linked List) -> `chest.h` & `chest.cpp`**
    - **Parent (`ElmChest`):** Menyimpan daftar peti (`idChest`, `namaChest`, `kapasitasSlot`).
    - **Child (`ElmItem`):** Menyimpan daftar slot item di dalam tiap peti (`namaItem`, `jumlahStack`, `isSmeltable`).
    - Mendukung fitur **Auto-Stacking** dengan batas maksimal **64 item per slot** dan validasi kapasitas slot peti.
 
-2. **Queue (FIFO, Singly Linked List) — `furnace.h` & `furnace.cpp`**
+2. **Queue (FIFO, Singly Linked List) $\rightarrow$ `furnace.h` & `furnace.cpp`**
    - Menyimpan antrean tugas peleburan (`namaItemMentah`, `jumlah`, `asalChestID`) menggunakan pointer `head` dan `tail`.
    - Menghitung estimasi durasi peleburan (**10 detik/item**) dan kebutuhan bahan bakar (**1 Coal untuk 8 item**).
 
