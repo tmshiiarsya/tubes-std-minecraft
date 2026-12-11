@@ -16,7 +16,7 @@ Aplikasi *console* berbasis C++ ini mereplikasi mekanik **Chest Storage** dan **
 ---
 
 ## Struktur Data yang Digunakan
-1. **Multi Linked List (1-to-N, Singly Linked List) -> `chest.h` & `chest.cpp`**
+1. **Multi Linked List (1-to-N, Singly Linked List) $\rightarrow$ `chest.h` & `chest.cpp`**
    - **Parent (`ElmChest`):** Menyimpan daftar peti (`idChest`, `namaChest`, `kapasitasSlot`).
    - **Child (`ElmItem`):** Menyimpan daftar slot item di dalam tiap peti (`namaItem`, `jumlahStack`, `isSmeltable`).
    - Mendukung fitur **Auto-Stacking** dengan batas maksimal **64 item per slot** dan validasi kapasitas slot peti.
@@ -28,12 +28,12 @@ Aplikasi *console* berbasis C++ ini mereplikasi mekanik **Chest Storage** dan **
 ---
 
 ## Fitur Utama Program
-1. **Tambah Chest Baru** — Menambahkan peti penyimpanan secara dinamis dengan validasi ID unik.
-2. **Simpan Item ke Chest (Auto-Stacking)** — Menggabungkan item sejenis hingga penuh 64/slot dan otomatis membuat slot baru untuk sisanya.
-3. **Tampilkan Semua Isi Chest** — Menampilkan seluruh peti, jumlah slot terpakai, dan detail item.
-4. **Masukkan Item ke Antrean Furnace (`transferToFurnace`)** — Memvalidasi status `isSmeltable`, menghapus item dari MLL, lalu memasukkannya ke Queue Furnace.
-5. **Lihat Antrean Furnace & Estimasi Bahan Bakar** — Menampilkan daftar antrean FIFO beserta total waktu dan kebutuhan Coal.
-6. **Proses Peleburan Terdepan (`processSmelting`)** — Melakukan `dequeue`, mengonversi item mentah menjadi item matang (misalnya *Raw Iron* $\rightarrow$ *Iron Ingot*, *Raw Beef* $\rightarrow$ *Steak*), dan mengembalikannya ke peti asal melalui `autoStackItem`.
+1. **Tambah Chest Baru:** Menambahkan peti penyimpanan secara dinamis dengan validasi ID unik.
+2. **Simpan Item ke Chest (Auto-Stacking):** Menggabungkan item sejenis hingga penuh 64/slot dan otomatis membuat slot baru untuk sisanya.
+3. **Tampilkan Semua Isi Chest:** Menampilkan seluruh peti, jumlah slot terpakai, dan detail item.
+4. **Masukkan Item ke Antrean Furnace (`transferToFurnace`):** Memvalidasi status `isSmeltable`, menghapus item dari MLL, lalu memasukkannya ke Queue Furnace.
+5. **Lihat Antrean Furnace & Estimasi Bahan Bakar:** Menampilkan daftar antrean FIFO beserta total waktu dan kebutuhan Coal.
+6. **Proses Peleburan Terdepan (`processSmelting`):** Melakukan `dequeue`, mengonversi item mentah menjadi item matang (misalnya *Raw Iron* $\rightarrow$ *Iron Ingot*, *Raw Beef* $\rightarrow$ *Steak*), dan mengembalikannya ke peti asal melalui `autoStackItem`.
 
 ---
 
