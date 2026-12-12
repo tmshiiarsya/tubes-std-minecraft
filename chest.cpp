@@ -118,6 +118,35 @@ void printAllChest(ListChest L) {
     }
 }
 
+void deleteChest(ListChest &L, string idChest) {
+    adrChest curr = findChest(L, idChest);
+    if (curr == nullptr) {
+        cout << "[GAGAL] Chest dengan ID '" << idChest << "' tidak ditemukan!" << endl;
+        return;
+    }
+
+    adrItem itemCurr = curr->firstItem;
+    while (itemCurr != nullptr) {
+        adrItem temp = itemCurr;
+        itemCurr = itemCurr->next;
+        delete temp;
+    }
+    curr->firstItem = nullptr;
+
+    if (curr == L.first) {
+        L.first = curr->next;
+    } else {
+        adrChest prev = L.first;
+        while (prev->next != curr) {
+            prev = prev->next;
+        }
+        prev->next = curr->next;
+    }
+
+    cout << "[SUKSES] Chest '" << curr->info.namaChest << "' [" << idChest << "] beserta seluruh isinya berhasil dihapus." << endl;
+    delete curr;
+}
+
 // === SUBPROGRAM TAMBAHAN: AUTO-STACKING (MAKSIMAL 64 PER SLOT) ===
 void autoStackItem(ListChest &L, string idChest, string namaItem, int jumlah, bool isSmeltable) {
     adrChest P = findChest(L, idChest);

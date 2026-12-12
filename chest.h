@@ -46,6 +46,7 @@ adrChest findChest(ListChest L, string idChest);
 adrItem findItemInChest(adrChest P, string namaItem);
 int countUsedSlots(adrChest P);
 void deleteItem(adrChest P, string namaItem);
+void deleteChest(ListChest &L, string idChest);
 void printAllChest(ListChest L);
 
 // === SUBPROGRAM TAMBAHAN MEKANIK GAME ===
