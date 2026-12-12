@@ -5,7 +5,6 @@
 #include <string>
 using namespace std;
 
-// Definisi tipe data info
 struct Chest {
     string idChest;
     string namaChest;
@@ -18,7 +17,6 @@ struct ItemSlot {
     bool isSmeltable;  // true jika bisa dilebur di Furnace
 };
 
-// Definisi pointer & elemen MLL
 typedef struct ElmChest *adrChest;
 typedef struct ElmItem *adrItem;
 
@@ -37,7 +35,7 @@ struct ListChest {
     adrChest first;
 };
 
-// === OPERASI PRIMITIF MLL ===
+// OPERASI PRIMITIF MLL
 void createListChest(ListChest &L);
 adrChest allocateChest(Chest data);
 adrItem allocateItem(ItemSlot data);
@@ -49,7 +47,7 @@ void deleteItem(adrChest P, string namaItem);
 void deleteChest(ListChest &L, string idChest);
 void printAllChest(ListChest L);
 
-// === SUBPROGRAM TAMBAHAN MEKANIK GAME ===
+// SUBPROGRAM TAMBAHAN MEKANIK GAME
 void autoStackItem(ListChest &L, string idChest, string namaItem, int jumlah, bool isSmeltable);
 
 #endif // CHEST_H_INCLUDED
