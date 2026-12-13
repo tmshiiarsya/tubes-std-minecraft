@@ -58,8 +58,20 @@ tubes-std-minecraft/
 
 ---
 ## Cara Menjalankan Program
+
 1. **Clone Repository:**
    ```bash
    git clone https://github.com/tmshiiarsya/tubes-std-minecraft.git
    ```
-   
+
+2. **Buka dan Jalankan via Code::Blocks:**
+	- Buka aplikasi **Code::Blocks IDE**.
+	- Pilih menu **File > Open...**, lalu buka file `TubesSTD_06_Minecraft.cbp` di dalam folder hasil _clone_.
+	- Tekan tombol **Build and Run (`F9`)** untuk mengompilasi dan menjalankan program.
+	
+3. **Atau Jalankan via Terminal (`g++`):**
+```bash
+cd tubes-std-minecraft
+g++ main.cpp chest.cpp furnace.cpp -o minecraft_sim
+./minecraft_sim
+```
